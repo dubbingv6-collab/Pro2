@@ -168,8 +168,10 @@
   "sent_at": 1797770257.0202813,
   "sent_at_iso": "2026-12-20T12:37:37Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "4-0",
+  "result": "won",
+  "settled_at": 1797772912.449518,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -270,8 +272,10 @@
   "sent_at": 1797770676.5659742,
   "sent_at_iso": "2026-12-20T12:44:36Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "4-0",
+  "result": "won",
+  "settled_at": 1797772912.4495206,
+  "result_notified": true
  },
  {
   "market": "FT_OVER_2_5",
