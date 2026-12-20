@@ -606,8 +606,10 @@
   "sent_at": 1797773526.9362662,
   "sent_at_iso": "2026-12-20T13:32:06Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "won",
+  "settled_at": 1797778575.5261226,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -640,8 +642,10 @@
   "sent_at": 1797773570.31569,
   "sent_at_iso": "2026-12-20T13:32:50Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-1",
+  "result": "lost",
+  "settled_at": 1797778586.1650205,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -674,8 +678,10 @@
   "sent_at": 1797773883.0900338,
   "sent_at_iso": "2026-12-20T13:38:03Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-1",
+  "result": "lost",
+  "settled_at": 1797778586.1650221,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -708,8 +714,10 @@
   "sent_at": 1797773930.326524,
   "sent_at_iso": "2026-12-20T13:38:50Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "won",
+  "settled_at": 1797778575.5261245,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -1056,8 +1064,10 @@
   "sent_at": 1797775753.561778,
   "sent_at_iso": "2026-12-20T14:09:13Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-1",
+  "result": "lost",
+  "settled_at": 1797778586.165024,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -1124,8 +1134,10 @@
   "sent_at": 1797776532.7967436,
   "sent_at_iso": "2026-12-20T14:22:12Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "2-2",
+  "result": "lost",
+  "settled_at": 1797778586.2953796,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -1701,6 +1713,40 @@
   "history_text": "📚 Son 20 alarm: %80.0 başarı (16 tuttu / 4 yattı)",
   "sent_at": 1797778313.444502,
   "sent_at_iso": "2026-12-20T14:51:53Z",
+  "ht_score": null,
+  "final_score": null,
+  "result": null
+ },
+ {
+  "market": "FT_OVER_2_5",
+  "name": "MS 2.5 Üst",
+  "event_id": "606449",
+  "home": "Union Brescia",
+  "away": "FC Lumezzane",
+  "minute": 65,
+  "score": "1-0",
+  "league": "Serie C, Girone A",
+  "period": "2nd_half",
+  "home_xg": 2.2,
+  "away_xg": 0.68,
+  "total_xg": 2.8800000000000003,
+  "home_sot": 5,
+  "away_sot": 2,
+  "total_sot": 7,
+  "home_shots": 18,
+  "away_shots": 8,
+  "total_shots": 26,
+  "home_momentum_5": 112.0,
+  "away_momentum_5": -112.0,
+  "home_momentum_10": 410.0,
+  "away_momentum_10": -410.0,
+  "home_momentum_15": 536.0,
+  "away_momentum_15": -536.0,
+  "red_card": false,
+  "xg_measured": true,
+  "history_text": "📚 Son 20 alarm: %80.0 başarı (16 tuttu / 4 yattı)",
+  "sent_at": 1797778574.4600976,
+  "sent_at_iso": "2026-12-20T14:56:14Z",
   "ht_score": null,
   "final_score": null,
   "result": null
