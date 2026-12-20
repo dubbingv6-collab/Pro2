@@ -1,0 +1,33 @@
+name: Daily Telegram Summary
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 00:05 Türkiye saati (UTC+3)
+    - cron: "5 21 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  daily-summary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Kalıcı alarm geçmişini al
+        run: |
+          mkdir -p data
+          git fetch origin data || true
+          git show origin/data:data/alert_log.json > data/alert_log.json 2>/dev/null || echo "[]" > data/alert_log.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Bağımlılıkları yükle
+        run: pip install -r requirements.txt
+      - name: Günlük ve haftalık özeti Telegram'a gönder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: PYTHONPATH=src python -m xg_alerts.daily_summary
