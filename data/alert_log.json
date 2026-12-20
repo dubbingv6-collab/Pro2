@@ -30,8 +30,10 @@
   "sent_at": 1797767004.644587,
   "sent_at_iso": "2026-12-20T11:43:24Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "2-1",
+  "result": "won",
+  "settled_at": 1797769768.8870747,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
