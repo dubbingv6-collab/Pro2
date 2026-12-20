@@ -1,1 +1,1 @@
-{"version": 1, "outbox": [], "pending": [], "sent": [], "last_signatures": {"216086": [45, "halftime", 1, 1, 2.23, 0.96, 2, 2, 11, 6, false]}}
+{"version": 1, "outbox": [], "pending": [], "sent": [], "last_signatures": {"216086": [48, "2nd_half", 1, 1, 2.1, 0.96, 2, 2, 12, 6, false], "210948": [23, "1st_half", 1, 0, 0.04, 0.57, 1, 0, 1, 2, false], "606444": [8, "1st_half", 0, 0, 0.33, 0.11, 1, 1, 4, 1, false]}}
