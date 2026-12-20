@@ -9,10 +9,13 @@ class TelegramNotifier:
     def __init__(self, bot_token, chat_id, timeout=15):
         if not bot_token:
             raise ValueError("TELEGRAM_BOT_TOKEN bulunamadı.")
+
         if not chat_id:
             raise ValueError("TELEGRAM_CHAT_ID bulunamadı.")
 
-        self.url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
+        self.url = (
+            f"https://api.telegram.org/bot{bot_token}/sendMessage"
+        )
         self.chat_id = chat_id
         self.timeout = max(1, float(timeout))
         self.session = requests.Session()
@@ -28,34 +31,56 @@ class TelegramNotifier:
                 },
                 timeout=self.timeout,
             )
-            response.raise_for_status()
 
+            response.raise_for_status()
             result = response.json()
+
             if not result.get("ok"):
-                logger.error("Telegram hatası: %s", result)
+                logger.error("Telegram API hatası: %s", result)
                 return False
 
+            logger.info("Telegram mesajı gönderildi.")
             return True
 
         except requests.RequestException:
             logger.exception("Telegram mesajı gönderilemedi.")
             return False
 
+        except ValueError:
+            logger.exception("Telegram yanıtı JSON olarak okunamadı.")
+            return False
+
+    def send_test(self):
+        message = (
+            "✅ PRO2 | TELEGRAM BAĞLANTI TESTİ\n"
+            "━━━━━━━━━━━━━━━━━━\n"
+            "Telegram bağlantısı başarılı.\n"
+            "Canlı xG alarm sistemi hazır."
+        )
+        return self._send_text(message)
+
     @staticmethod
     def _v(value, digits=None):
         if value is None:
             return "—"
+
         try:
             if digits is not None:
                 return f"{float(value):.{digits}f}"
         except (TypeError, ValueError):
             pass
+
         return str(value)
 
     def format_message(self, alert):
         home = alert.get("home", "Ev sahibi")
         away = alert.get("away", "Deplasman")
-        market = alert.get("name") or alert.get("market", "Bilinmiyor")
+
+        market = (
+            alert.get("name")
+            or alert.get("market")
+            or "Bilinmiyor"
+        )
 
         minute = self._v(alert.get("minute"))
         score = alert.get("score", "—")
@@ -74,14 +99,18 @@ class TelegramNotifier:
         am = self._v(alert.get("away_momentum_5"), 1)
 
         try:
-            total_xg = float(alert["home_xg"]) + float(alert["away_xg"])
+            total_xg = (
+                float(alert["home_xg"])
+                + float(alert["away_xg"])
+            )
             total_xg_text = f"{total_xg:.2f}"
         except (KeyError, TypeError, ValueError):
             total_xg_text = "—"
 
-        history = alert.get("history_text")
-        if not history:
-            history = "Henüz yeterli kayıt yok."
+        history = (
+            alert.get("history_text")
+            or "Henüz yeterli kayıt yok."
+        )
 
         message = (
             "⚽ PRO2 | CANLI ALARM\n"
@@ -107,7 +136,9 @@ class TelegramNotifier:
         return message[:3990]
 
     def send(self, alert):
-        return self._send_text(self.format_message(alert))
+        return self._send_text(
+            self.format_message(alert)
+        )
 
     def send_result(self, row):
         result = row.get("result")
@@ -130,3 +161,11 @@ class TelegramNotifier:
         )
 
         return self._send_text(message)
+
+    def send_many(self, alerts):
+        results = []
+
+        for alert in alerts:
+            results.append(self.send(alert))
+
+        return all(results)
