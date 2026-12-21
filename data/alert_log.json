@@ -2118,8 +2118,10 @@
   "sent_at": 1797887811.4068012,
   "sent_at_iso": "2026-12-21T21:16:51Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "3-4",
+  "result": "won",
+  "settled_at": 1797893023.3491085,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
