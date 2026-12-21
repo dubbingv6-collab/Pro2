@@ -1938,8 +1938,10 @@
   "sent_at": 1797874661.6956651,
   "sent_at_iso": "2026-12-21T17:37:41Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-1",
+  "result": "won",
+  "settled_at": 1797879361.6152735,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -2008,7 +2010,9 @@
   "sent_at": 1797878142.7713735,
   "sent_at_iso": "2026-12-21T18:35:42Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-1",
+  "result": "lost",
+  "settled_at": 1797879361.6152759,
+  "result_notified": true
  }
 ]
