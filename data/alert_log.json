@@ -2586,7 +2586,9 @@
   "sent_at": 1798052857.7356374,
   "sent_at_iso": "2026-12-23T19:07:37Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-1",
+  "result": "won",
+  "settled_at": 1798056068.1679842,
+  "result_notified": true
  }
 ]
