@@ -4206,8 +4206,10 @@
   "sent_at": 1798307663.1629646,
   "sent_at_iso": "2026-12-26T17:54:23Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-0",
+  "result": "won",
+  "settled_at": 1798329669.4679832,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -4240,8 +4242,10 @@
   "sent_at": 1798307663.3578186,
   "sent_at_iso": "2026-12-26T17:54:23Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-0",
+  "result": "won",
+  "settled_at": 1798329669.4679859,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -4274,8 +4278,10 @@
   "sent_at": 1798307845.1264315,
   "sent_at_iso": "2026-12-26T17:57:25Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-0",
+  "result": "lost",
+  "settled_at": 1798329669.4679875,
+  "result_notified": true
  },
  {
   "market": "FT_AWAY",
@@ -4308,8 +4314,10 @@
   "sent_at": 1798307905.1450036,
   "sent_at_iso": "2026-12-26T17:58:25Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-1",
+  "result": "lost",
+  "settled_at": 1798329669.7138226,
+  "result_notified": true
  },
  {
   "market": "FT_OVER_2_5",
@@ -4342,8 +4350,10 @@
   "sent_at": 1798308693.993784,
   "sent_at_iso": "2026-12-26T18:11:33Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-1",
+  "result": "lost",
+  "settled_at": 1798329669.713825,
+  "result_notified": true
  },
  {
   "market": "FT_AWAY",
@@ -4376,8 +4386,10 @@
   "sent_at": 1798308754.1031752,
   "sent_at_iso": "2026-12-26T18:12:34Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-4",
+  "result": "won",
+  "settled_at": 1798329670.1191387,
+  "result_notified": true
  },
  {
   "market": "FT_OVER_2_5",
@@ -4410,7 +4422,9 @@
   "sent_at": 1798309602.3699193,
   "sent_at_iso": "2026-12-26T18:26:42Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-4",
+  "result": "won",
+  "settled_at": 1798329670.119141,
+  "result_notified": true
  }
 ]
