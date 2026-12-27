@@ -4494,8 +4494,10 @@
   "sent_at": 1798375047.313711,
   "sent_at_iso": "2026-12-27T12:37:27Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "won",
+  "settled_at": 1798379742.5403318,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -4564,8 +4566,10 @@
   "sent_at": 1798377212.1713297,
   "sent_at_iso": "2026-12-27T13:13:32Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "won",
+  "settled_at": 1798379742.5403342,
+  "result_notified": true
  },
  {
   "market": "FT_OVER_2_5",
@@ -4598,7 +4602,9 @@
   "sent_at": 1798377392.562732,
   "sent_at_iso": "2026-12-27T13:16:32Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "lost",
+  "settled_at": 1798379742.5403361,
+  "result_notified": true
  }
 ]
