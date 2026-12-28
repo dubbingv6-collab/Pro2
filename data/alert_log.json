@@ -5610,8 +5610,10 @@
   "sent_at": 1798485205.8241036,
   "sent_at_iso": "2026-12-28T19:13:25Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-1",
+  "result": "lost",
+  "settled_at": 1798490444.503537,
+  "result_notified": true
  },
  {
   "market": "FT_OVER_2_5",
