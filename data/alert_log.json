@@ -5718,8 +5718,10 @@
   "sent_at": 1798569405.196389,
   "sent_at_iso": "2026-12-29T18:36:45Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-1",
+  "result": "won",
+  "settled_at": 1798574183.174687,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -5752,8 +5754,10 @@
   "sent_at": 1798569405.384793,
   "sent_at_iso": "2026-12-29T18:36:45Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-1",
+  "result": "won",
+  "settled_at": 1798574183.1746914,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
