@@ -5790,8 +5790,10 @@
   "sent_at": 1798572098.291374,
   "sent_at_iso": "2026-12-29T19:21:38Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "2-2",
+  "result": "lost",
+  "settled_at": 1798576893.2466888,
+  "result_notified": true
  },
  {
   "market": "FT_AWAY",
