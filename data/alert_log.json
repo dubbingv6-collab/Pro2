@@ -8428,8 +8428,10 @@
   "sent_at": 1798664487.4752977,
   "sent_at_iso": "2026-12-30T21:01:27Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "lost",
+  "settled_at": 1798666590.2278,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
