@@ -8706,8 +8706,10 @@
   "sent_at": 1798725395.3352556,
   "sent_at_iso": "2026-12-31T13:56:35Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "2-1",
+  "result": "won",
+  "settled_at": 1798729844.7261245,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -8740,7 +8742,9 @@
   "sent_at": 1798727245.2872043,
   "sent_at_iso": "2026-12-31T14:27:25Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "2-1",
+  "result": "won",
+  "settled_at": 1798729844.7261267,
+  "result_notified": true
  }
 ]
