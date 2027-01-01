@@ -8886,8 +8886,10 @@
   "sent_at": 1798808179.6708043,
   "sent_at_iso": "2027-01-01T12:56:19Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "2-0",
+  "result": "won",
+  "settled_at": 1798813533.9072473,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
