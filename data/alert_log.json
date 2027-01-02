@@ -11190,8 +11190,10 @@
   "sent_at": 1798903690.8591912,
   "sent_at_iso": "2027-01-02T15:28:10Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "4-4",
+  "result": "lost",
+  "settled_at": 1798909107.4746413,
+  "result_notified": true
  },
  {
   "market": "FT_AWAY",
@@ -11260,8 +11262,10 @@
   "sent_at": 1798903901.4219518,
   "sent_at_iso": "2027-01-02T15:31:41Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "won",
+  "settled_at": 1798908958.133844,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -11294,8 +11298,10 @@
   "sent_at": 1798904225.79277,
   "sent_at_iso": "2027-01-02T15:37:05Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "won",
+  "settled_at": 1798908958.1338458,
+  "result_notified": true
  },
  {
   "market": "FT_OVER_2_5",
@@ -11364,8 +11370,10 @@
   "sent_at": 1798904290.8162367,
   "sent_at_iso": "2027-01-02T15:38:10Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "4-4",
+  "result": "won",
+  "settled_at": 1798909107.4746435,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -11542,8 +11550,10 @@
   "sent_at": 1798906863.5223575,
   "sent_at_iso": "2027-01-02T16:21:03Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "won",
+  "settled_at": 1798908953.4810665,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -11576,8 +11586,10 @@
   "sent_at": 1798906923.1554163,
   "sent_at_iso": "2027-01-02T16:22:03Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-0",
+  "result": "won",
+  "settled_at": 1798908958.1338472,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -11610,8 +11622,10 @@
   "sent_at": 1798907278.5698462,
   "sent_at_iso": "2027-01-02T16:27:58Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "2-0",
+  "result": "won",
+  "settled_at": 1798908953.6327622,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
