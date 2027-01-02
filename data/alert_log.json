@@ -10542,8 +10542,10 @@
   "sent_at": 1798898615.434834,
   "sent_at_iso": "2027-01-02T14:03:35Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-2",
+  "result": "won",
+  "settled_at": 1798903560.2901144,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -10576,8 +10578,10 @@
   "sent_at": 1798898809.1283464,
   "sent_at_iso": "2027-01-02T14:06:49Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-2",
+  "result": "lost",
+  "settled_at": 1798903560.290117,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -10610,8 +10614,10 @@
   "sent_at": 1798898859.1853282,
   "sent_at_iso": "2027-01-02T14:07:39Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "2-0",
+  "result": "won",
+  "settled_at": 1798903560.50279,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -10644,8 +10650,10 @@
   "sent_at": 1798898859.3862224,
   "sent_at_iso": "2027-01-02T14:07:39Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-1",
+  "result": "won",
+  "settled_at": 1798903570.05354,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -10714,8 +10722,10 @@
   "sent_at": 1798898966.490001,
   "sent_at_iso": "2027-01-02T14:09:26Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-0",
+  "result": "won",
+  "settled_at": 1798903619.2083387,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -10748,8 +10758,10 @@
   "sent_at": 1798898976.5162685,
   "sent_at_iso": "2027-01-02T14:09:36Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-0",
+  "result": "lost",
+  "settled_at": 1798903619.2083406,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -10782,8 +10794,10 @@
   "sent_at": 1798899066.7013974,
   "sent_at_iso": "2027-01-02T14:11:06Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-1",
+  "result": "won",
+  "settled_at": 1798903570.053543,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -10816,8 +10830,10 @@
   "sent_at": 1798899073.5458274,
   "sent_at_iso": "2027-01-02T14:11:13Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "3-0",
+  "result": "won",
+  "settled_at": 1798903691.0252385,
+  "result_notified": true
  },
  {
   "market": "BTTS_NO",
@@ -10850,8 +10866,10 @@
   "sent_at": 1798899153.2156675,
   "sent_at_iso": "2027-01-02T14:12:33Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "3-0",
+  "result": "won",
+  "settled_at": 1798903691.0252404,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -10954,8 +10972,10 @@
   "sent_at": 1798899576.2754538,
   "sent_at_iso": "2027-01-02T14:19:36Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "3-0",
+  "result": "lost",
+  "settled_at": 1798903691.025242,
+  "result_notified": true
  },
  {
   "market": "FT_UNDER_2_5",
@@ -10988,8 +11008,10 @@
   "sent_at": 1798900691.536778,
   "sent_at_iso": "2027-01-02T14:38:11Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-0",
+  "result": "won",
+  "settled_at": 1798903619.2083426,
+  "result_notified": true
  },
  {
   "market": "FT_OVER_2_5",
@@ -11056,8 +11078,10 @@
   "sent_at": 1798901496.3445256,
   "sent_at_iso": "2027-01-02T14:51:36Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "1-2",
+  "result": "won",
+  "settled_at": 1798903560.2901192,
+  "result_notified": true
  },
  {
   "market": "FT_AWAY",
@@ -11090,8 +11114,10 @@
   "sent_at": 1798902052.820979,
   "sent_at_iso": "2027-01-02T15:00:52Z",
   "ht_score": null,
-  "final_score": null,
-  "result": null
+  "final_score": "0-1",
+  "result": "won",
+  "settled_at": 1798903570.0535448,
+  "result_notified": true
  },
  {
   "market": "FT_HOME",
@@ -11123,6 +11149,74 @@
   "history_text": "📚 Son 60 alarm: %60.0 başarı (36 tuttu / 24 yattı)",
   "sent_at": 1798903282.0290844,
   "sent_at_iso": "2027-01-02T15:21:22Z",
+  "ht_score": null,
+  "final_score": null,
+  "result": null
+ },
+ {
+  "market": "FT_AWAY",
+  "name": "MS2",
+  "event_id": "209717",
+  "home": "Brentford",
+  "away": "Crystal Palace",
+  "minute": 26,
+  "score": "0-1",
+  "league": "Premier League",
+  "period": "1st_half",
+  "home_xg": 0.12,
+  "away_xg": 1.24,
+  "total_xg": 1.3599999999999999,
+  "home_sot": 0,
+  "away_sot": 4,
+  "total_sot": 4,
+  "home_shots": 2,
+  "away_shots": 8,
+  "total_shots": 10,
+  "home_momentum_5": -109.0,
+  "away_momentum_5": 109.0,
+  "home_momentum_10": -213.0,
+  "away_momentum_10": 213.0,
+  "home_momentum_15": -217.0,
+  "away_momentum_15": 217.0,
+  "red_card": false,
+  "xg_measured": true,
+  "history_text": "📚 Son 60 alarm: %61.7 başarı (37 tuttu / 23 yattı)",
+  "sent_at": 1798903690.8591912,
+  "sent_at_iso": "2027-01-02T15:28:10Z",
+  "ht_score": null,
+  "final_score": null,
+  "result": null
+ },
+ {
+  "market": "FT_AWAY",
+  "name": "MS2",
+  "event_id": "224320",
+  "home": "Plymouth Argyle",
+  "away": "Luton Town",
+  "minute": 27,
+  "score": "0-0",
+  "league": "League One",
+  "period": "1st_half",
+  "home_xg": 0.04,
+  "away_xg": 1.73,
+  "total_xg": 1.77,
+  "home_sot": 1,
+  "away_sot": 3,
+  "total_sot": 4,
+  "home_shots": 1,
+  "away_shots": 6,
+  "total_shots": 7,
+  "home_momentum_5": -241.0,
+  "away_momentum_5": 241.0,
+  "home_momentum_10": -403.0,
+  "away_momentum_10": 403.0,
+  "home_momentum_15": -437.0,
+  "away_momentum_15": 437.0,
+  "red_card": false,
+  "xg_measured": true,
+  "history_text": "📚 Son 60 alarm: %63.3 başarı (38 tuttu / 22 yattı)",
+  "sent_at": 1798903740.7796285,
+  "sent_at_iso": "2027-01-02T15:29:00Z",
   "ht_score": null,
   "final_score": null,
   "result": null
